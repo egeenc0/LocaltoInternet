@@ -1,0 +1,6 @@
+@LocalToInternetAPI_HostAddress = http://localhost:5112
+
+GET {{LocalToInternetAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
